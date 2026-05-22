@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "uniwind";
+
+@layer theme {
+  :root {
+    @variant dark {
+      --color-primary: #273c75;
+      --color-typography: #fff;
+    }
+
+    @variant light {
+      --color-primary: #00a8ff;
+      --color-typography: #000;
+    }
+  }
+}
